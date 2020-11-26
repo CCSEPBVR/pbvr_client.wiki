@@ -6,7 +6,9 @@
 
 
 #### GLEW
-    Brew install glew
+    brew install glew
+    brew info glew
+    export GLEW_DIR= (glew install directory info from above)
 
 #### KVS
 Checkout and build KVS 2.9.0.pbvr from https://github.com/CCSEPBVR/KVS
@@ -18,14 +20,16 @@ Do not enable SupportQt in kvs.conf
     git checkout release-v2.9.0.pbvr
 
     #Build release version
-    export KVS_DIR=~/KVS_2.9.0.pbvr.release                  # It is ok to chose another directory or name, but you need to remember where it was.
+    export KVS_DIR=~/KVS_2.9.0.pbvr.release                  # It is ok to chose another directory or name, 
+                                                             # but you need to remember where it was.
     export PATH=$KVS_DIR/bin:$PATH
     make clean
     make -j8
     make install
 
     #Build debug version   (OPTIONAL)
-    export KVS_DIR=~/KVS_2.9.0.pbvr.debug                   # It is ok to chose another directory, but you need to remember where it was.
+    export KVS_DIR=~/KVS_2.9.0.pbvr.debug                   # It is ok to chose another directory, 
+                                                            #but you need to remember where it was.
     export DEBUG=1
     make clean
     make -j8
@@ -44,7 +48,7 @@ Do not enable SupportQt in kvs.conf
     #Checkout pbvr
     git clone https://github.com/CCSEPBVR/pbvr_client.git 
     cd pbvr_client
-    git checkout release-14                     # Or select alternative release
+    git checkout release-14                                         # Or select alternative release
     
     #Command line build  (OPTIONAL)
     mkdir build-14.1.release
