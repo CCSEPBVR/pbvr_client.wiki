@@ -72,6 +72,6 @@ Do not enable SupportQt in kvs.conf
     make -j
    
     #Run pbvr client server
-    App/pbvr_client.app/Contents/MacOS/pbvr_client -S m -vin ./case.pfi -shading P,0.6,0.6,0.6,30. 
+    App/pbvr_client.app/Contents/MacOS/pbvr_client 
     
   
