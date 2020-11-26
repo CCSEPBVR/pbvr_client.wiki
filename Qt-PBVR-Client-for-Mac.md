@@ -39,7 +39,7 @@ Do not enable SupportQt in kvs.conf
     Check out simple_example from pbvr_client.
 
 
-### Building PBVR QtClient for client server
+### Command line build of PBVR QtClient for client server
 
     #Checkout pbvr
     git clone https://github.com/CCSEPBVR/pbvr_client.git 
@@ -57,10 +57,10 @@ Do not enable SupportQt in kvs.conf
     App/pbvr_client.app/Contents/MacOS/pbvr_client -S m -vin ./case.pfi -shading P,0.6,0.6,0.6,30.
 
 
-### Building PBVR QtClient for Insitu 
+### Command line build of PBVR QtClient for Insitu 
 
     #Checkout pbvr
-    git clone https://github.com/CCSEPBVR/pbvr_client.git  # Skip if you already cloned
+    git clone https://github.com/CCSEPBVR/pbvr_client.git           # You can skip this if you already cloned
     cd pbvr_client
     git checkout is_pbvr_gpu                                         
     
