@@ -1,1 +1,1 @@
-[Build Instructions for mac](Qt-PBVR-Client)
+[Build Instructions for mac](QtPBVRClient)
