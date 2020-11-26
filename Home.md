@@ -1,1 +1,1 @@
-Welcome to the pbvr_client wiki!
+[Build Instructions for mac](Qt-PBVR-Client)
